@@ -426,15 +426,6 @@ interface CustomIndicatorConfig {
 
 ---
 
-## License
-
-```javascript
-// Read license info
-const { plan, valid, expired, watermark, daysLeft, features } = chart.license
-
-// Hot-swap the license key at runtime (returns Promise<boolean>)
-const ok = await chart.setLicenseKey(newEd25519TokenFromBE)
-```
 
 **Plan values:** `'free'`, `'trial'`, `'standard'`, `'professional'`, `'enterprise'`
 
