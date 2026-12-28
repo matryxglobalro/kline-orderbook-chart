@@ -81,18 +81,5 @@ Unlike traditional JavaScript charting libraries, the entire computation pipelin
 - **I want to detect iceberg orders from orderbook data** → [Advanced Topics](./advanced.md#iceberg-order-detection)
 - **I want to build Renko / Range / Tick charts** → [Chart Aggregation](./chart-aggregation.md)
 
----
-
-## Licensing
-
-kline-orderbook-chart is commercial software. A valid license key is required for production use.
-
-| Plan | Key Features |
-|---|---|
-| **Standard** | Candlestick + Volume, RSI + EMA, 5 drawing tools |
-| **Professional** | + Orderbook Heatmap, Footprint, Liquidation, OI, CVD, Funding Rate, Large Trades, all drawing tools |
-| **Enterprise** | + VRVP, TPO, Smart Money Concepts, VPIN, Stops & Icebergs, Custom Indicator Plugin, white-label |
-
-A **14-day free trial** is available with no credit card required. Trial builds render correctly but display a watermark.
 
 [Request a trial key →](https://app.tapedelta.com/charting-library/pricing)
