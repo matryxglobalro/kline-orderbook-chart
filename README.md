@@ -546,12 +546,6 @@ See [full Vue guide](docs/examples/vue.md) for composables, theme switching, and
 
 ---
 
-## Licensing
-
-Free 14-day trial included. **Native / Desktop (GPUI / Rust)** ships under the
-same commercial licence as the web build — a precompiled engine binary, not
-source (see [Native & Desktop docs](https://tapedelta.com/docs/charting-library/native-gpui)).
-Contact us for pricing and license options:
 
 <p align="center">
   <a href="https://app.tapedelta.com/trading/chart-terminal">Try live demo</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
@@ -605,13 +599,6 @@ The web docs are the canonical source. The Markdown copies below mirror the same
 | Theming | [tapedelta.com/docs/charting-library/theming-and-colors](https://tapedelta.com/docs/charting-library/theming-and-colors) | [docs/guides/themes.md](docs/guides/themes.md) |
 | Advanced Topics | [tapedelta.com/docs/charting-library/performance](https://tapedelta.com/docs/charting-library/performance) | [docs/guides/advanced.md](docs/guides/advanced.md) |
 
-### Reference
-
-| Guide | Web docs | GitHub mirror |
-|---|---|---|
-| API Reference | [tapedelta.com/docs/charting-library/introduction](https://tapedelta.com/docs/charting-library/introduction) | [docs/api/README.md](docs/api/README.md) |
-| [React Integration](docs/examples/react.md) | Hooks, resize, WebSocket |
-| [Vue 3 Integration](docs/examples/vue.md) | Composables, theme switching |
 
 ---
 
@@ -629,12 +616,7 @@ Requires ES2020.
 
 ---
 
-## License
 
-This is proprietary commercial software. A valid license key is required for production use.
-Free 14-day trial is available with watermark.
-
-See [LICENSE](./LICENSE) for full terms.
 
 ---
 
